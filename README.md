@@ -13,6 +13,7 @@ Short case studies of things I've built. Builds marked "Built at PHAGE" were mad
 | [Model Assurance](case-studies/model-assurance.md) | AI model monitoring and contract SLAs | Prototype |
 | [Agentic vendor vs legal exposure scan](case-studies/agentic-legal-exposure-scan.md) | AI vendor risk, legal and compliance | Prototype |
 | [Guided app walkthrough kit](case-studies/walkthrough-kit.md) | App testing | Prototype |
+| [CRM Pipeline Playbook](case-studies/crm-pipeline-playbook.md) | Sales pipeline operations | Live |
 
 Each new build that ships gets an entry here.
 
