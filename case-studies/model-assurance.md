@@ -10,4 +10,6 @@
 
 **How it's built.** A single HTML page, plus a spreadsheet registry of frameworks and metrics with citations.
 
-**Screenshots.** _To add._
+**Screenshots.** Sample data only: the vendor, sites, values and flags are invented to show the workflow.
+
+![Model Assurance worklist of flagged concerns](../images/model-assurance/worklist.png)

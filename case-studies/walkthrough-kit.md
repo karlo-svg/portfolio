@@ -10,4 +10,6 @@
 
 **How it's built.** A brand-neutral HTML template with a shared database for answers, and a prompt that fills it in for a given app.
 
-**Screenshots.** _To add._
+**Screenshots.** The brand-neutral template with demo answers.
+
+![Tester view with steps marked Works and Confusing](../images/walkthrough-kit/tester-view.png)

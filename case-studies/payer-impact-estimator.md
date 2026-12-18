@@ -13,4 +13,7 @@
 
 **How it's built.** HTML/JS app, Python data preparation, hosted on Cloudflare behind an email sign-in gate. It runs on licensed covered-lives data, which is why the app itself isn't public.
 
-**Screenshots.** _To add: input panel and payer breakdown on illustrative numbers._
+**Screenshots.** Shown on synthetic demo data: generated payers and an illustrative biomarker rate.
+
+![Patient funnel and state map](img/payer-impact-estimator-funnel-map.png)
+![Patients by payer](img/payer-impact-estimator-payer-table.png)

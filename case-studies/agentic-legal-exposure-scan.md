@@ -10,4 +10,8 @@
 
 **How it's built.** Web research compiled into a single HTML page. It is a point-in-time scan (December 2026).
 
-**Screenshots.** _To add._
+**Screenshots.**
+
+![Scan overview with headline figures](../images/agentic-legal-exposure-scan/overview.png)
+
+![Workflows plotted by vendor traction against legal exposure](../images/agentic-legal-exposure-scan/traction-vs-exposure.png)
