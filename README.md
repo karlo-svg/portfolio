@@ -1,6 +1,6 @@
 # Portfolio
 
-Short case studies of things I've built. Builds marked "Built at PHAGE" were made for [PHAGE Corporation](https://phageco.com) and its Datum Atlas practice. Their code is private because it touches client or licensed data, so each write-up covers the problem, the audience, what the build does and how it's made, with screenshots on demo or synthetic data.
+Short case studies of things I've built. Builds marked "Built at PHAGE" were made for [PHAGE Corporation](https://phageco.com) and its Datum Atlas practice. Their code is private because it touches client or licensed data, so each write-up covers the problem, the audience, what the build does and how it's made, with screenshots on demo or synthetic data. Personal builds link to their public repo where there is one.
 
 | Case study | Domain | Status |
 |---|---|---|
@@ -10,6 +10,7 @@ Short case studies of things I've built. Builds marked "Built at PHAGE" were mad
 | [phageco.com and the Datum Atlas brand](case-studies/phageco-site-and-brand.md) | Web, design systems, access control | Live |
 | [Cultivation Engine and lead data system](case-studies/cultivation-engine.md) | Business development operations | Prototype / live |
 | [Agent Context Audit](case-studies/agent-context-audit.md) | AI agent readiness | Live (parked) |
+| [Campaign Journal](case-studies/campaign-journal.md) | Interactive publishing, tabletop games (personal build) | Prototype |
 | [CRM Pipeline Playbook](case-studies/crm-pipeline-playbook.md) | Sales pipeline operations | Live |
 | [Datum Atlas SOW template](case-studies/sow-template.md) | Engagement scoping, contracts | Prototype |
 | [Crawl Companion](case-studies/crawl-companion.md) | Real-time multi-user app (personal) | Live |
