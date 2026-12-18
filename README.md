@@ -11,6 +11,7 @@ Short case studies of things I've built. Builds marked "Built at PHAGE" were mad
 | [Cultivation Engine and lead data system](case-studies/cultivation-engine.md) | Business development operations | Prototype / live |
 | [Agent Context Audit](case-studies/agent-context-audit.md) | AI agent readiness | Live (parked) |
 | [CRM Pipeline Playbook](case-studies/crm-pipeline-playbook.md) | Sales pipeline operations | Live |
+| [Datum Atlas SOW template](case-studies/sow-template.md) | Engagement scoping, contracts | Prototype |
 
 Each new build that ships gets an entry here.
 
