@@ -12,6 +12,6 @@
 
 **How it's built.** HTML/CSS, Node.js and Playwright for rendering, Python for the slide and PPTX versions.
 
-**Open source.** The template is public: [one-pager-template](https://github.com/phageco/one-pager-template).
+**Open source.** The template will be public as `one-pager-template` (coming soon).
 
 **Screenshots.** _To add: two or three finished one-pagers._

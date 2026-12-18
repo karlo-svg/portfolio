@@ -16,4 +16,4 @@
 
 **Data.** Real contact data never leaves the private repo. Screenshots use a scrubbed sample seed.
 
-**Open source.** [attendee-matcher](https://github.com/phageco/attendee-matcher) · [industry-tagger](https://github.com/phageco/industry-tagger)
+**Open source.** `attendee-matcher` (coming soon) · `industry-tagger` (coming soon)
