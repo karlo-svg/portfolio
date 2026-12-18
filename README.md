@@ -1,0 +1,18 @@
+# Portfolio
+
+Short case studies of things I've built. Builds marked "Built at PHAGE" were made for [PHAGE Corporation](https://phageco.com) and its Datum Atlas practice. Their code is private because it touches client or licensed data, so each write-up covers the problem, the audience, what the build does and how it's made, with screenshots on demo or synthetic data.
+
+| Case study | Domain | Status |
+|---|---|---|
+| [Policy Assurance](case-studies/policy-assurance.md) | Revenue cycle, denials prevention | Prototype |
+| [Payer Impact Estimator](case-studies/payer-impact-estimator.md) | Market access, trial feasibility | Live (gated) |
+| [Capability one-pagers](case-studies/capability-one-pagers.md) | Health system and life science AI adoption | Live |
+| [phageco.com and the Datum Atlas brand](case-studies/phageco-site-and-brand.md) | Web, design systems, access control | Live |
+| [Cultivation Engine and lead data system](case-studies/cultivation-engine.md) | Business development operations | Prototype / live |
+| [Agent Context Audit](case-studies/agent-context-audit.md) | AI agent readiness | Live (parked) |
+
+Each new build that ships gets an entry here.
+
+## Case study format
+
+Problem · Who it's for · What it does · How it's built · Status · Screenshots
