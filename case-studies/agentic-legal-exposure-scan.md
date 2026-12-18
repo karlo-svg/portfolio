@@ -12,6 +12,6 @@
 
 **Screenshots.**
 
-![Scan overview with headline figures](../images/agentic-legal-exposure-scan/overview.png)
+![Scan overview with headline figures](img/agentic-legal-exposure-scan-overview.png)
 
-![Workflows plotted by vendor traction against legal exposure](../images/agentic-legal-exposure-scan/traction-vs-exposure.png)
+![Workflows plotted by vendor traction against legal exposure](img/agentic-legal-exposure-scan-traction-vs-exposure.png)

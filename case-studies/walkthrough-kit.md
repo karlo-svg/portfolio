@@ -12,4 +12,4 @@
 
 **Screenshots.** The brand-neutral template with demo answers.
 
-![Tester view with steps marked Works and Confusing](../images/walkthrough-kit/tester-view.png)
+![Tester view with steps marked Works and Confusing](img/walkthrough-kit-tester-view.png)
