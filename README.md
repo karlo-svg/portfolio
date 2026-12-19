@@ -1,6 +1,6 @@
 # Portfolio
 
-Short case studies of things I've built. Builds marked "Built at PHAGE" were made for [PHAGE Corporation](https://phageco.com) and its Datum Atlas practice. Their code is private because it touches client or licensed data, so each write-up covers the problem, the audience, what the build does and how it's made, with screenshots on demo or synthetic data.
+Short case studies of things I've built. Builds marked "Built at PHAGE" were made for [PHAGE Corporation](https://phageco.com) and its Datum Atlas practice. Their code is private because it touches client or licensed data, so each write-up covers the problem, the audience, what the build does and how it's made, with screenshots on demo or synthetic data. The one exception is the [one-pager template](https://github.com/phageco/one-pager-template), which is open source.
 
 All case studies were last reviewed in December 2026.
 
