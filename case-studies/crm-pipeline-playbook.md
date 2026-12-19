@@ -15,4 +15,6 @@
 
 **How it's built.** HubSpot Sales Hub Starter (deal pipelines, custom properties, tasks), the HubSpot connector for Claude, and a Claude skill written in Markdown. Forecast reporting is not built yet.
 
-**Screenshots.** _To add: diagram of the two pipelines and the retainer/placement model, with synthetic deal names._
+**Diagram.** Both pipelines, the retainer and placement model, and the slotting rules. All deal names are made up.
+
+![Two-pipeline CRM structure with retainer and placement deals](images/crm-pipeline-playbook-diagram.svg)
