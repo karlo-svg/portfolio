@@ -15,5 +15,3 @@
 **How it's built.** Python, CSV/XLSX, CRM and drive connectors, scheduled tasks, and a Claude artifact app with a shared database.
 
 **Data.** Real contact data never leaves the private repo. Screenshots use a scrubbed sample seed.
-
-**Open source.** `attendee-matcher` (coming soon) · `industry-tagger` (coming soon)

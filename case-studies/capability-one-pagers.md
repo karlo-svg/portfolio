@@ -12,5 +12,4 @@
 
 **How it's built.** HTML/CSS, Node.js and Playwright for rendering, Python for the slide and PPTX versions.
 
-
 **Screenshots.** _To add: two or three finished one-pagers._
