@@ -15,4 +15,4 @@
 
 **Status.** Prototype. Version 1 is awaiting its first internal review. The repo is private because it holds PHAGE's contract paper.
 
-**Screenshots.** _To add: the cover and a scope page from the blank template._
+**Screenshots.** None. Even blank, the template is PHAGE's confidential contract paper.

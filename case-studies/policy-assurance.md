@@ -16,4 +16,8 @@
 
 **Data.** Patients are synthetic. Example policies are public documents.
 
-**Screenshots.** _To add: worklist, case detail with layer trace, override sign-off._
+**Screenshots.** Synthetic patients, a placeholder payer and placeholder vendors.
+
+![Worklist ordered by denial risk and filing deadline](img/policy-assurance-worklist.png)
+
+![Case detail with denial risk drivers, recommended policy and the annotated note](img/policy-assurance-case-detail.png)

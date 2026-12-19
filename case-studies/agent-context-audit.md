@@ -10,4 +10,8 @@
 
 **How it's built.** A single HTML/JS file on a Cloudflare static site.
 
-**Screenshots.** _To add: mode picker and findings page._
+**Screenshots.** The scanner's built-in example setup, not a real team's agents.
+
+![Symptom questions with the failure-mode scores](img/agent-context-audit-symptoms.png)
+
+![Findings, highest risk first, each quoting the lines that triggered it](img/agent-context-audit-findings.png)

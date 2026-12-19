@@ -12,4 +12,8 @@
 
 **How it's built.** HTML/CSS, Node.js and Playwright for rendering, Python for the slide and PPTX versions.
 
-**Screenshots.** _To add: two or three finished one-pagers._
+**Screenshots.** Two finished one-pagers. The documentation example uses a synthetic patient.
+
+![Digital pathology capability map](img/capability-one-pagers-digital-pathology.png)
+
+![Point-of-care documentation capture one-pager](img/capability-one-pagers-documentation-capture.png)
