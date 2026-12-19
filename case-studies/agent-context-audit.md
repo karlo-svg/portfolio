@@ -1,6 +1,6 @@
 # Agent Context Audit
 
-*Built at PHAGE · Live, parked*
+*Built at PHAGE · Parked*
 
 **Problem.** Teams can't tell how well their AI agents are set up with the context they need to do the job.
 
