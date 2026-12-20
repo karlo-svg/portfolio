@@ -1,6 +1,6 @@
 # Portfolio
 
-Short case studies of things I've built. Builds marked "Built at PHAGE" were made for [PHAGE Corporation](https://phageco.com) and its Datum Atlas practice. Their code is private because it touches client or licensed data, so each write-up covers the problem, the audience, what the build does and how it's made, with screenshots on demo or synthetic data. The one exception is the [one-pager template](https://github.com/phageco/one-pager-template), which is open source.
+Short case studies of things I've built. Builds marked "Built at PHAGE" were made for [PHAGE Corporation](https://phageco.com) and its Datum Atlas practice. Their code is private because it touches client or licensed data, so each write-up covers the problem, the audience, what the build does and how it's made, with screenshots on demo or synthetic data. The exceptions are the [one-pager template](https://github.com/phageco/one-pager-template) and [Review Firefly](https://github.com/phageco/review-firefly), which are open source.
 
 All case studies were last reviewed in December 2026.
 
@@ -23,6 +23,12 @@ All case studies were last reviewed in December 2026.
 | [Cultivation Engine and lead data system](case-studies/cultivation-engine.md) | Business development operations | Live, board in prototype |
 | [CRM Pipeline Playbook](case-studies/crm-pipeline-playbook.md) | Sales pipeline operations | Live |
 | [Guided app walkthrough kit](case-studies/walkthrough-kit.md) | App testing | Prototype |
+
+## Hardware and IoT builds
+
+| Case study | Domain | Status |
+|---|---|---|
+| [Review Firefly](case-studies/review-firefly.md) | Ambient IoT signals from live data | Prototype, open source |
 
 Each new build that ships gets an entry here.
 
