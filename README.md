@@ -30,6 +30,15 @@ All case studies were last reviewed in December 2026.
 |---|---|---|
 | [Review Firefly](case-studies/review-firefly.md) | Ambient IoT signals from live data | Prototype, open source |
 
+## Personal practice builds
+
+Side projects where I practice taking an idea through testing and refining to something people use, with AI as the coding partner. The subjects are playful. The methods carry over.
+
+| Case study | What it was practice in | Status |
+|---|---|---|
+| [Crawl Companion](case-studies/crawl-companion.md) | Live shared data, permissions, tested releases | Live for a private group |
+| [Campaign Journal](case-studies/campaign-journal.md) | Content modeling, data-driven publishing | Working prototype |
+
 Each new build that ships gets an entry here.
 
 ## Case study format
